@@ -13,7 +13,7 @@ import LeftNav from "@/components/LeftNav.vue";
         <img src="../../assets/files/historyHeader.gif" alt="HUMIS project"/>
       </router-link>
 
-      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>
+<!--      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>-->
     </header>
 
     <section class="middle">

@@ -18,11 +18,13 @@
       <div class="bottom">
 
         <slot name="left-bottom">
-          bottom of left side
+
         </slot>
 
       </div>
     </section>
+
+    <hr class="black-vertical-line"/>
 
     <section class="right-side">
 
@@ -40,11 +42,12 @@
 section.two-column-layout {
   display: flex;
   gap: 10px;
-  border: 1px dotted blue;
+  //border: 1px dotted blue;
   min-height: 500px;
 
+
   section {
-    border: 1px dashed green;
+    //border: 1px dashed green;
 
     &.left-side {
       width: 35%;
@@ -53,9 +56,14 @@ section.two-column-layout {
       justify-content: space-between;
     }
 
+
     &.right-side {
       width: 65%;
     }
+  }
+  .black-vertical-line{
+    border-left: 2px dotted #888;
+
   }
 }
 </style>
