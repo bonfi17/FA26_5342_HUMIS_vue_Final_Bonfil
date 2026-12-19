@@ -16,6 +16,7 @@ import PhiAlphaTheta from  "@/views/Undergrad-Students/PhiAlphaTheta.vue";
 import requirements from  "@/views/Undergrad-Students/requirements.vue";
 import scholarships from  "@/views/Undergrad-Students/scholarships.vue";
 import StudentAdvisoryCommittee from  "@/views/Undergrad-Students/StudentAdvisoryCommittee.vue";
+import undergradLandingpage from"@/views/Undergrad-Students/undergradLandingpage.vue"
 
 
 
@@ -84,7 +85,14 @@ const router = createRouter({
             path: '/Undergraduate-Students',
             name: 'Undergraduate-Students',
             component: UndergraduateStudents,
+            redirect: {name: 'undergradLandingpage'},
             children: [
+                {
+                    path: 'undergradLandingpage',
+                    name: 'undergradLandingpage',
+                    component: undergradLandingpage,
+                },
+
                 {
                     path: 'Advising',
                     name: 'Advising',
